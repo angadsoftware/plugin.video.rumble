@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.rumble" name="Rumble" version="1.0.1" provider-name="ANGAD Software">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Watch videos and live streams from Rumble</summary>
+    <description lang="en_GB">Browse top videos, latest uploads, editor picks, live streams and categories on Rumble, search for videos, and open channels. Choose your preferred playback quality in the settings.</description>
+    <disclaimer lang="en_GB">Unofficial addon by ANGAD Software. Rumble and its logo belong to their respective owners. This addon reads publicly available Rumble pages and may need updating if the website changes.</disclaimer>
+    <platform>all</platform>
+    <license>GPL-3.0-or-later</license>
+    <news>1.0.1 - Improved search reliability (browser-like headers, cookies, fallback search URLs) and clearer error messages
+1.0.0 - Initial release</news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>

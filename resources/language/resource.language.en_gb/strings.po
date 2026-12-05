@@ -1,0 +1,100 @@
+# Kodi Media Center language file
+# Addon Name: Rumble
+# Addon id: plugin.video.rumble
+# Addon Provider: ANGAD Software
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#30000"
+msgid "Top today"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Top this week"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Latest videos"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Editor picks"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Live now"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Categories"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Search"
+msgstr ""
+
+msgctxt "#30007"
+msgid "Next page"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Go to channel"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Select quality"
+msgstr ""
+
+msgctxt "#30010"
+msgid "No playable stream found"
+msgstr ""
+
+msgctxt "#30011"
+msgid "Could not reach Rumble"
+msgstr ""
+
+msgctxt "#30012"
+msgid "No results"
+msgstr ""
+
+msgctxt "#30013"
+msgid "Search Rumble"
+msgstr ""
+
+msgctxt "#30100"
+msgid "Playback"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Preferred quality"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Best available"
+msgstr ""
+
+msgctxt "#30103"
+msgid "Up to 1080p"
+msgstr ""
+
+msgctxt "#30104"
+msgid "Up to 720p"
+msgstr ""
+
+msgctxt "#30105"
+msgid "Up to 480p"
+msgstr ""
+
+msgctxt "#30106"
+msgid "Up to 360p"
+msgstr ""
+
+msgctxt "#30107"
+msgid "Ask every time"
+msgstr ""
+
+msgctxt "#30108"
+msgid "Prefer HLS streams when available"
+msgstr ""
